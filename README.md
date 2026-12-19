@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sankhadeep Dey
 
-<!--
-**sankhadeepdey2005/sankhadeepdey2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Enthusiast**
 
-Here are some ideas to get you started:
+I am building my skills in cybersecurity, with a focus on how systems are attacked and how to defend them. This profile is where I will share my notes, labs and projects as I learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+| Area | Focus |
+| --- | --- |
+| Network Security | Protocols, traffic analysis and firewalls |
+| Web Application Security | OWASP Top 10 and secure coding |
+| Ethical Hacking | Reconnaissance, vulnerability assessment and responsible disclosure |
+| Security Operations | Log monitoring, threat detection and incident response |
+
+## My Approach
+
+I believe in ethical, authorized and responsible security practice: test only with permission, document clearly and help make systems safer.
+
+## Contact
+
+**Name:** Sankhadeep Dey
+
+**Email:** sankhadeepdey2005@gmail.com
