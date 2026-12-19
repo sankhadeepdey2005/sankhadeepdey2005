@@ -4,6 +4,13 @@
 
 I work in cybersecurity with a focus on protecting networks, applications and data. I look at systems the way an attacker would, then use that understanding to make them harder to break.
 
+## Projects
+
+| Project | Description |
+| --- | --- |
+| [Security Header Checker](https://github.com/sankhadeepdey2005/security-header-checker) | Python tool that checks websites for common HTTP security headers |
+| [Cybersecurity Notes](https://github.com/sankhadeepdey2005/cybersecurity-notes) | Practical notes on network security, web security and incident response |
+
 ## Focus Areas
 
 | Area | What it covers |
@@ -23,8 +30,4 @@ I work in cybersecurity with a focus on protecting networks, applications and da
 
 ## Contact
 
-**Name:** Sankhadeep Dey
-
 **Email:** sankhadeepdey2005@gmail.com
-
-**GitHub:** github.com/sankhadeepdey2005
