@@ -1,24 +1,30 @@
-# Hi, I'm Sankhadeep Dey
+# Sankhadeep Dey
 
-**Cybersecurity Enthusiast**
+### Cybersecurity Professional
 
-I am building my skills in cybersecurity, with a focus on how systems are attacked and how to defend them. This profile is where I will share my notes, labs and projects as I learn.
+I work in cybersecurity with a focus on protecting networks, applications and data. I look at systems the way an attacker would, then use that understanding to make them harder to break.
 
-## Areas of Interest
+## Focus Areas
 
-| Area | Focus |
+| Area | What it covers |
 | --- | --- |
-| Network Security | Protocols, traffic analysis and firewalls |
-| Web Application Security | OWASP Top 10 and secure coding |
+| Network Security | Protocols, traffic analysis, firewalls and secure configuration |
+| Web Application Security | OWASP Top 10, input validation and secure coding |
 | Ethical Hacking | Reconnaissance, vulnerability assessment and responsible disclosure |
 | Security Operations | Log monitoring, threat detection and incident response |
 
-## My Approach
+## How I Work
 
-I believe in ethical, authorized and responsible security practice: test only with permission, document clearly and help make systems safer.
+**Ethical first.** Testing is done only with clear permission and within scope.
+
+**Clear reporting.** Every finding should come with its impact and a practical fix.
+
+**Always learning.** Threats change constantly, so I keep my knowledge up to date.
 
 ## Contact
 
 **Name:** Sankhadeep Dey
 
 **Email:** sankhadeepdey2005@gmail.com
+
+**GitHub:** github.com/sankhadeepdey2005
